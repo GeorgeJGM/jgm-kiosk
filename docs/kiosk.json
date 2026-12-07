@@ -1,11 +1,11 @@
 {
-  "title": "My Tablet",
+  "title": "SS-1",
   "refreshMinutes": 10,
   "camera": true,
   "microphone": false,
   "fileUploads": true,
   "branding": true,
-  "allowedDomains": [],
+  "allowedDomains": ["*"],
   "shortcuts": [
     {
       "label": "PowerFab",
